@@ -29,5 +29,8 @@ triangle(300,135,290,150,310,150);
 triangle(325,135,320,150,340,150);
 
 // Power-up (bottom-left quarter)
-
+fill(255,0,0);
+ellipse(70,300,60,60);
+ellipse(128,300,60,60);
+triangle(40,310,100,370,70,310);
 // My icon (bottom-right quarter)
